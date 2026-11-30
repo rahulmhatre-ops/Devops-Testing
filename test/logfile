@@ -1,0 +1,7 @@
+192.168.1.45 - - [26/Nov/2026:10:15:32 +0530] "GET /index.html HTTP/1.1" 200 4523 "https://www.google.com/" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/129.0.0.0 Safari/537.36"
+192.168.1.45 - - [26/Nov/2026:10:15:33 +0530] "GET /assets/style.css HTTP/1.1" 200 1284 "https://example.com/index.html" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/129.0.0.0 Safari/537.36"
+192.168.1.45 - - [26/Nov/2026:10:15:33 +0530] "GET /favicon.ico HTTP/1.1" 404 196 "https://example.com/index.html" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/129.0.0.0 Safari/537.36"
+203.0.113.88 - alice [26/Nov/2026:10:18:05 +0530] "POST /api/v1/login HTTP/2.0" 200 512 "https://example.com/login" "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.0 Safari/605.1.15"
+198.51.100.12 - - [26/Nov/2026:10:21:19 +0530] "GET /.env HTTP/1.1" 403 153 "-" "python-requests/2.32.3"
+198.51.100.12 - - [26/Nov/2026:10:21:20 +0530] "GET /wp-admin/setup-config.php HTTP/1.1" 404 196 "-" "python-requests/2.32.3"
+172.16.0.10 - - [26/Nov/2026:10:25:44 +0530] "GET /dashboard HTTP/1.1" 502 552 "https://example.com/login" "Mozilla/5.0 (iPhone; CPU iPhone OS 18_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.0 Mobile/15E148 Safari/604.1"
